@@ -13,8 +13,8 @@
 
   async function boot() {
     const [pageHtml, css] = await Promise.all([
-      ungzipText('payload.html.gz'),
-      ungzipText('styles.css.gz')
+      ungzipText('payload.bin'),
+      ungzipText('styles.bin')
     ]);
 
     const parsed = new DOMParser().parseFromString(pageHtml, 'text/html');
